@@ -309,6 +309,41 @@ def render_contribution_snake(days: list[dict], total_year: int) -> str:
 </svg>'''
 
 
+def to_light_svg(svg: str, is_snake: bool = False) -> str:
+    """Convert a dark obsidian+teal SVG cleanly into a crisp light-mode variant."""
+    swaps = [
+        ("#070C12", "#F4F8FA"),
+        ("#0A1620", "#FFFFFF"),
+        ("#091017", "#F4F8FA"),
+        ("#0B1922", "#FFFFFF"),
+        ("#0F2630", "#DCE9EE"),
+        ("#1B4650", "#8BB8C0"),
+        ("#18424B", "#B0CFD6"),
+        ("#122732", "#CBE0E6"),
+        ("#183842", "#B0CFD6"),
+        ("#F0F6FC", "#0C1C26"),
+        ("#DCE8EE", "#16303D"),
+        ("#8FB0BC", "#456876"),
+        ("#7DA0AE", "#4A6D7B"),
+        ("#6F909E", "#5A7885"),
+        ("#5C7F8A", "#648390"),
+        ("#9EB3C2", "#4E6A78"),
+        ("#52E0D0", "#00897B"),
+        ("#00BFA6", "#00897B"),
+        ("#00D4C0", "#009688"),
+        ("#A8FAF0", "#00695C"),
+    ]
+    out = svg
+    for a, b in swaps:
+        out = out.replace(a, b)
+    if is_snake:
+        out = out.replace("#0D1922", "#E6EEF1")
+        out = out.replace("#0E3942", "#B2DFDB")
+        out = out.replace("#135D66", "#4DB6AC")
+        out = out.replace("#00A896", "#00897B")
+    return out
+
+
 def update_readme_timestamp(readme_path: Path, stamp: str) -> None:
     if not readme_path.exists():
         return
@@ -364,6 +399,11 @@ def main() -> None:
     (ASSETS / "stats-card.svg").write_text(stats_svg, encoding="utf-8")
     (ASSETS / "langs-card.svg").write_text(langs_svg, encoding="utf-8")
     (ASSETS / "github-snake-dark.svg").write_text(snake_svg, encoding="utf-8")
+
+    # Generate light-mode counterparts via deterministic palette mapping
+    (ASSETS / "stats-card-light.svg").write_text(to_light_svg(stats_svg), encoding="utf-8")
+    (ASSETS / "langs-card-light.svg").write_text(to_light_svg(langs_svg), encoding="utf-8")
+    (ASSETS / "github-snake-light.svg").write_text(to_light_svg(snake_svg, is_snake=True), encoding="utf-8")
 
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
     update_readme_timestamp(ROOT / "README.md", stamp)

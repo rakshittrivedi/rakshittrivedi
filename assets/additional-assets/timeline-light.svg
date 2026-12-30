@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="196" viewBox="0 0 1180 196">
+  <defs>
+    <linearGradient id="tlbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F7F9"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="tlline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A8CBD2" stop-opacity="0.3"/>
+      <stop offset="15%" stop-color="#00897B" stop-opacity="0.9"/>
+      <stop offset="82%" stop-color="#00897B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00897B" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1178" height="194" rx="10" fill="url(#tlbg)" stroke="#8BB8C0" stroke-width="1.4"/>
+  <text x="28" y="32" font-family="'Consolas','Courier New',monospace" font-size="11.5" font-weight="700" fill="#00897B" letter-spacing="1.6">TIMELINE.LOG // VERIFIED BUILD MILESTONES</text>
+  <text x="1152" y="32" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#5A7885">SOURCE: GITHUB REPOSITORY HISTORY</text>
+
+  <!-- Main horizontal telemetry track -->
+  <line x1="70" y1="92" x2="1110" y2="92" stroke="url(#tlline)" stroke-width="2.2"/>
+  <circle r="4" fill="#00796B" opacity="0.85">
+    <animate attributeName="cx" values="70;1110" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="92;92" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.08;0.92;1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: 2025.02 -->
+  <circle cx="96" cy="92" r="7" fill="#FFFFFF" stroke="#00897B" stroke-width="2"/>
+  <circle cx="96" cy="92" r="2.6" fill="#00897B"/>
+  <text x="96" y="70" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" font-weight="700" fill="#00897B">2025.02</text>
+  <text x="96" y="122" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="12" font-weight="700" fill="#0C1C26">Joined GitHub</text>
+  <text x="96" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#3B5B68">B.Tech CS (AI)</text>
+  <text x="96" y="155" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5A7885">Start of Journey</text>
+
+  <!-- Node 2: 2026.03 -->
+  <circle cx="290" cy="92" r="7" fill="#FFFFFF" stroke="#00897B" stroke-width="2"/>
+  <circle cx="290" cy="92" r="2.6" fill="#00897B"/>
+  <text x="290" y="70" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" font-weight="700" fill="#00897B">2026.03</text>
+  <text x="290" y="122" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="12" font-weight="700" fill="#0C1C26">Core Foundations</text>
+  <text x="290" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#3B5B68">75DaysLeetCode</text>
+  <text x="290" y="155" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5A7885">pandas-eda · SQL</text>
+
+  <!-- Node 3: 2026.05-06 -->
+  <circle cx="484" cy="92" r="7" fill="#FFFFFF" stroke="#00897B" stroke-width="2"/>
+  <circle cx="484" cy="92" r="2.6" fill="#00897B"/>
+  <text x="484" y="70" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" font-weight="700" fill="#00897B">2026.05–06</text>
+  <text x="484" y="122" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="12" font-weight="700" fill="#0C1C26">Applied ML &amp; UI</text>
+  <text x="484" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#3B5B68">smart-mfg-ai</text>
+  <text x="484" y="155" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5A7885">manga-portfolio</text>
+
+  <!-- Node 4: 2026.07 -->
+  <circle cx="678" cy="92" r="7.5" fill="#FFFFFF" stroke="#00796B" stroke-width="2.2"/>
+  <circle cx="678" cy="92" r="3" fill="#00897B"/>
+  <text x="678" y="70" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" font-weight="700" fill="#00796B">2026.07</text>
+  <text x="678" y="122" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="12" font-weight="700" fill="#0C1C26">EEG-RL Research</text>
+  <text x="678" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#3B5B68">DQN · PPO · A3C</text>
+  <text x="678" y="155" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5A7885">Active → 2026.12</text>
+
+  <!-- Node 5: 2026.09-10 -->
+  <circle cx="872" cy="92" r="7" fill="#FFFFFF" stroke="#00897B" stroke-width="2"/>
+  <circle cx="872" cy="92" r="2.6" fill="#00897B"/>
+  <text x="872" y="70" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" font-weight="700" fill="#00897B">2026.09–10</text>
+  <text x="872" y="122" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="12" font-weight="700" fill="#0C1C26">Hackathon Sprints</text>
+  <text x="872" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#3B5B68">SIH26012</text>
+  <text x="872" y="155" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5A7885">AquaSave (RudraX)</text>
+
+  <!-- Node 6: NOW / NEXT -->
+  <circle cx="1066" cy="92" r="8" fill="#0B222A" stroke="#00897B" stroke-width="2">
+    <animate attributeName="r" values="7;10;7" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1066" cy="92" r="3" fill="#00796B"/>
+  <text x="1066" y="70" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" font-weight="700" fill="#00796B">2026.12 → NEXT</text>
+  <text x="1066" y="122" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="12" font-weight="700" fill="#0C1C26">Building What's Next</text>
+  <text x="1066" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#00897B">Agentic AI · RL</text>
+  <text x="1066" y="155" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5A7885">Portfolio · Products</text>
+</svg>

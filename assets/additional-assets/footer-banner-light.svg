@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="142" viewBox="0 0 1200 142">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EDF4F7"/>
+      <stop offset="50%" stop-color="#F6FAFB"/>
+      <stop offset="100%" stop-color="#E7F2F4"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00897B" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00897B" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00A896" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#00897B" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00897B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="142" rx="10" fill="url(#fbg)" stroke="#88B6BE" stroke-width="1.4"/>
+  <line x1="80" y1="2" x2="1120" y2="2" stroke="url(#fline)" stroke-width="2"/>
+  <path d="M16,32 L16,16 L32,16" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.7"/>
+  <path d="M1168,16 L1184,16 L1184,32" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.7"/>
+  <path d="M16,110 L16,126 L32,126" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.7"/>
+  <path d="M1168,126 L1184,126 L1184,110" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.7"/>
+  <text x="600" y="52" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="13" fill="#00796B" letter-spacing="4">RAKSHIT.exe // TRANSMISSION END</text>
+  <text x="600" y="88" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-size="22" font-weight="700" fill="#0C1C26" letter-spacing="6">CODE   |   RESEARCH   |   INNOVATE   |   ACHIEVE</text>
+  <text x="600" y="116" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="12" fill="#466875" letter-spacing="1.6">Exploring intelligence. Engineering possibilities. Building what comes next.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="48" viewBox="0 0 760 48">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF5F7"/>
+      <stop offset="50%" stop-color="#F6FAFB"/>
+      <stop offset="100%" stop-color="#EEF5F7"/>
+    </linearGradient>
+    <clipPath id="clip1"><rect x="44" y="0" height="48" width="0"><animate attributeName="width" values="0;0;420;420;0;0" keyTimes="0;0.01;0.08;0.21;0.245;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip2"><rect x="44" y="0" height="48" width="0"><animate attributeName="width" values="0;0;420;420;0;0" keyTimes="0;0.26;0.33;0.46;0.495;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip3"><rect x="44" y="0" height="48" width="0"><animate attributeName="width" values="0;0;480;480;0;0" keyTimes="0;0.51;0.58;0.71;0.745;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip4"><rect x="44" y="0" height="48" width="0"><animate attributeName="width" values="0;0;480;480;0;0" keyTimes="0;0.76;0.83;0.96;0.995;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <rect x="1" y="1" width="758" height="46" rx="8" fill="url(#bg)" stroke="#7FB4BC" stroke-width="1.2"/>
+  <circle cx="24" cy="24" r="4.5" fill="#00897B"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="44" y="30" font-family="'Consolas','Courier New',monospace" font-size="16" font-weight="600" fill="#00796B" letter-spacing="0.8" clip-path="url(#clip1)">&gt; Exploring intelligence._</text>
+  <text x="44" y="30" font-family="'Consolas','Courier New',monospace" font-size="16" font-weight="600" fill="#00796B" letter-spacing="0.8" clip-path="url(#clip2)">&gt; Engineering possibilities._</text>
+  <text x="44" y="30" font-family="'Consolas','Courier New',monospace" font-size="16" font-weight="600" fill="#00796B" letter-spacing="0.8" clip-path="url(#clip3)">&gt; Researching RL &amp; Healthcare AI._</text>
+  <text x="44" y="30" font-family="'Consolas','Courier New',monospace" font-size="16" font-weight="600" fill="#00796B" letter-spacing="0.8" clip-path="url(#clip4)">&gt; Building what comes next._</text>
+  <text x="646" y="29" font-family="'Consolas','Courier New',monospace" font-size="11" fill="#4A6B78" letter-spacing="1.2">SYS:READY</text>
+  <circle cx="732" cy="24" r="3" fill="#00897B" opacity="0.65"><animate attributeName="r" values="2.5;4;2.5" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>

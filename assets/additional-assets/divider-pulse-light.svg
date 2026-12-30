@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="22" viewBox="0 0 1200 22">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DCE9EE" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#8BBBC2" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#00897B" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#8BBBC2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCE9EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00897B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00A896" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00897B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="11" x2="1180" y2="11" stroke="url(#lineGrad)" stroke-width="1.4"/>
+  <rect x="-240" y="9.5" width="240" height="3" fill="url(#sweep)"><animate attributeName="x" values="-240;1200" dur="4.2s" repeatCount="indefinite"/></rect>
+  <polygon points="600,5 606,11 600,17 594,11" fill="#F2F7F9" stroke="#00897B" stroke-width="1.4"/>
+  <circle cx="600" cy="11" r="1.8" fill="#00897B"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="576" cy="11" r="1.5" fill="#6AA8AE"/>
+  <circle cx="624" cy="11" r="1.5" fill="#6AA8AE"/>
+</svg>

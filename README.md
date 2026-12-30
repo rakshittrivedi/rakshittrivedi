@@ -1,15 +1,24 @@
 <!-- =========================================================
      RAKSHIT.exe // AI/ML Engineer • Research Enthusiast
      GitHub Profile README — https://github.com/rakshittrivedi
+     Native GitHub Dark / Light Mode via picture media queries
 ========================================================== -->
 
 <div align="center">
 
-<img src="./assets/banner.png" alt="RAKSHIT.exe — Rakshit Trivedi | AI/ML Engineer, Research Enthusiast & Builder" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-swing-dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-swing-light.gif" />
+  <img src="./assets/hero-swing-dark.gif" alt="RAKSHIT.exe — Rakshit Trivedi interactive pixel-art hero: rooftop coding, launching grappling line, swinging across AI/ML/RL, Healthcare EEG, and Agentic Builder nodes" width="100%" />
+</picture>
 
-<br/>
+<br/><br/>
 
-<img src="./assets/additional-assets/hero-typing.svg" alt="Exploring intelligence. Engineering possibilities. Building what comes next." width="760" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/hero-typing.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/hero-typing-light.svg" />
+  <img src="./assets/additional-assets/hero-typing.svg" alt="Exploring intelligence. Engineering possibilities. Building what comes next." width="760" />
+</picture>
 
 <br/><br/>
 
@@ -23,9 +32,15 @@
 
 <br/>
 
+<sub>*Auto-adapts to GitHub **Dark** &amp; **Light** appearance settings.*</sub>
+
 </div>
 
-<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-pulse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-pulse-light.svg" />
+  <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+</picture>
 
 ## `01` / ABOUT ME
 
@@ -55,7 +70,11 @@ I am a Computer Science undergraduate specializing in **Artificial Intelligence*
 - **Currently exploring:** **Agentic AI**, reinforcement learning for complex decision-making, and scalable AI-enabled products.
 - **Mindset:** *"Not gifted, just gritted."* — Learn deeply, test honestly, ship thoughtfully.
 
-<img src="./assets/additional-assets/divider-eeg.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-eeg.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-eeg-light.svg" />
+  <img src="./assets/additional-assets/divider-eeg.svg" width="100%" alt="" />
+</picture>
 
 ## `02` / THE RESEARCH LAB
 
@@ -135,7 +154,11 @@ flowchart LR
 
 > **Research Ethos:** Prioritize clean validation splits, explainability, and honest reporting over inflated claims.
 
-<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-pulse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-pulse-light.svg" />
+  <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+</picture>
 
 ## `03` / FEATURED PROJECTS
 
@@ -145,22 +168,38 @@ flowchart LR
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/rakshittrivedi/eeg">
-        <img src="./assets/cards/card-eeg.svg" width="100%" alt="EEG x Reinforcement Learning — Modular ML, CNN & RL Framework" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-eeg.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-eeg-light.svg" />
+          <img src="./assets/cards/card-eeg.svg" width="100%" alt="EEG x Reinforcement Learning — Modular ML, CNN & RL Framework" />
+        </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/cards/card-parkinsons.svg" width="100%" alt="Parkinson's Disease Detection — SACK Ensemble Research" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-parkinsons.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-parkinsons-light.svg" />
+        <img src="./assets/cards/card-parkinsons.svg" width="100%" alt="Parkinson's Disease Detection — SACK Ensemble Research" />
+      </picture>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/rakshittrivedi/AquaSave-Codefiesta">
-        <img src="./assets/cards/card-aquasave.svg" width="100%" alt="AquaSave — Smart Rainwater Harvesting SCADA Platform" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-aquasave.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-aquasave-light.svg" />
+          <img src="./assets/cards/card-aquasave.svg" width="100%" alt="AquaSave — Smart Rainwater Harvesting SCADA Platform" />
+        </picture>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/rakshittrivedi/portfolio">
-        <img src="./assets/cards/card-portfolio.svg" width="100%" alt="Neighbourhood Express Portfolio — TypeScript, Vite & Cloudflare Workers AI" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-portfolio.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-portfolio-light.svg" />
+          <img src="./assets/cards/card-portfolio.svg" width="100%" alt="Neighbourhood Express Portfolio — TypeScript, Vite & Cloudflare Workers AI" />
+        </picture>
       </a>
     </td>
   </tr>
@@ -188,7 +227,11 @@ flowchart LR
 
 </div>
 
-<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-pulse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-pulse-light.svg" />
+  <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+</picture>
 
 ## `04` / TECHNICAL ARSENAL
 
@@ -196,13 +239,21 @@ flowchart LR
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,html,css&theme=dark" alt="Languages: Python, C, C++, Java, JavaScript, TypeScript, HTML, CSS" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,html,css&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,html,css&theme=dark" alt="Languages: Python, C, C++, Java, JavaScript, TypeScript, HTML, CSS" />
+</picture>
 
 <br/><br/>
 
 **AI / ML & Data Science**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="AI/ML: PyTorch, TensorFlow, Scikit-learn" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=light" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="AI/ML: PyTorch, TensorFlow, Scikit-learn" />
+</picture>
 
 <sub><code>NumPy</code> · <code>Pandas</code> · <code>SciPy</code> · <code>MNE-Python</code> · <code>Gymnasium</code> · <code>SHAP</code> · <code>Matplotlib</code> · <code>Seaborn</code> · <code>Jupyter</code></sub>
 
@@ -210,36 +261,48 @@ flowchart LR
 
 **Engineering, Cloud & Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,mysql,react,nodejs,vite,vercel,cloudflare&theme=dark" alt="Tools: Git, GitHub, Linux, VS Code, Docker, MySQL, React, Node.js, Vite, Vercel, Cloudflare" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,mysql,react,nodejs,vite,vercel,cloudflare&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,mysql,react,nodejs,vite,vercel,cloudflare&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,mysql,react,nodejs,vite,vercel,cloudflare&theme=dark" alt="Tools: Git, GitHub, Linux, VS Code, Docker, MySQL, React, Node.js, Vite, Vercel, Cloudflare" />
+</picture>
 
 <sub><code>SQL</code> · <code>Socket.IO</code> · <code>MongoDB</code> · <code>Pytest</code> · <code>Ruff</code> · <code>YAML</code></sub>
 
 </div>
 
-<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-pulse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-pulse-light.svg" />
+  <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+</picture>
 
 ## `05` / BEYOND ENGINEERING &nbsp;·&nbsp; *THE PIXEL CORNER*
 
-<div align="center">
-
 <table>
   <tr>
-    <td align="center" width="36%">
-      <img src="./assets/character.png" width="240" alt="Original pixel-art developer character with red-and-black hoodie, headphones, glasses, laptop, and glowing-eyed black cat" />
+    <td align="center" width="38%">
+      <img src="./assets/character.png" width="248" alt="Original pixel-art developer character with red-and-black hoodie, headphones, glasses, laptop, and glowing-eyed black cat" />
       <br/>
-      <sub><code>MASCOT // ORIGINAL CHARACTER</code></sub>
+      <sub><code>ROOFTOP.EXE // ORIGINAL MASCOT</code></sub>
     </td>
-    <td align="center" width="64%">
-      <img src="./assets/character.gif" width="460" alt="Seamless pixel-art animation: rooftop coding, launching grappling line, swinging across futuristic skyline, landing, and returning to laptop" />
-      <br/>
-      <sub><code>[ ROOFTOP MODE ]</code> → <code>[ SWING MODE ]</code> → <code>[ BACK TO BUILDING ]</code></sub>
+    <td width="62%" valign="middle">
+
+**`CURRENTLY.LOG`**
+
+| Signal | Status |
+|:---|:---|
+| `BUILDING` | Applied AI systems &amp; research tooling |
+| `RESEARCHING` | Reinforcement learning for EEG &amp; healthcare AI |
+| `EXPLORING` | Agentic AI workflows &amp; product engineering |
+| `COLLABORATING` | Hackathons (Codefiesta 5.0 · SIH26012) &amp; builders |
+| `MINDSET` | *"Not gifted, just gritted."* |
+
+<sub>Even builders need a rooftop debugging break — watch the skyline swing loop up top.</sub>
+
     </td>
   </tr>
 </table>
-
-*Even builders need a rooftop debugging break.*
-
-</div>
 
 <br/>
 
@@ -254,26 +317,46 @@ Great technology happens where **technical depth meets ambitious execution**. Ou
 
 <div align="center">
 
-<img src="./assets/additional-assets/timeline.svg" width="100%" alt="Verified GitHub Build Milestone Timeline (2025.02 to NEXT)" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/timeline.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/timeline-light.svg" />
+  <img src="./assets/additional-assets/timeline.svg" width="100%" alt="Verified GitHub Build Milestone Timeline (2025.02 to NEXT)" />
+</picture>
 
 </div>
 
-<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-pulse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-pulse-light.svg" />
+  <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+</picture>
 
 ## `06` / GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="./assets/stats-card.svg" alt="Self-hosted GitHub Telemetry Card for rakshittrivedi" />
-<img width="49%" src="./assets/langs-card.svg" alt="Self-hosted Language Distribution Card for rakshittrivedi" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-card.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-card-light.svg" />
+  <img width="49%" src="./assets/stats-card.svg" alt="Self-hosted GitHub Telemetry Card for rakshittrivedi" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-card.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/langs-card-light.svg" />
+  <img width="49%" src="./assets/langs-card.svg" alt="Self-hosted Language Distribution Card for rakshittrivedi" />
+</picture>
 
 <br/>
 
-<img width="100%" src="./assets/github-snake-dark.svg" alt="Animated Contribution Snake over rakshittrivedi's live 12-month GitHub contribution grid" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake-light.svg" />
+  <img width="100%" src="./assets/github-snake-dark.svg" alt="Animated Contribution Snake over rakshittrivedi's live 12-month GitHub contribution grid" />
+</picture>
 
 <br/>
 
-<sub>Auto-updated every 12 hours via <code>.github/workflows/update-stats.yml</code> &nbsp;·&nbsp; <!-- LAST_SYNC:START -->`LAST_SYNC: 2026-12-30 07:00 UTC`<!-- LAST_SYNC:END --></sub>
+<sub>Auto-updated every 12 hours via <code>.github/workflows/update-stats.yml</code> &nbsp;·&nbsp; <!-- LAST_SYNC:START -->`LAST_SYNC: 2026-12-30 07:14 UTC`<!-- LAST_SYNC:END --></sub>
 
 </div>
 
@@ -286,7 +369,7 @@ Great technology happens where **technical depth meets ambitious execution**. Ou
 
 <div align="center">
 
-<img width="72%" src="https://streak-stats.demolab.com?user=rakshittrivedi&theme=transparent&hide_border=true&ring=52E0D0&fire=52E0D0&currStreakLabel=52E0D0&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak Stats" />
+<img width="72%" src="https://streak-stats.demolab.com?user=rakshittrivedi&theme=transparent&hide_border=true&ring=52E0D0&fire=52E0D0&currStreakLabel=52E0D0&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak Stats" />
 
 <br/>
 
@@ -296,7 +379,11 @@ Great technology happens where **technical depth meets ambitious execution**. Ou
 
 </details>
 
-<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/divider-pulse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/divider-pulse-light.svg" />
+  <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+</picture>
 
 ## `07` / LET'S CONNECT
 
@@ -313,6 +400,10 @@ Open to **AI/ML research collaborations**, **engineering opportunities**, **hack
 
 <br/><br/>
 
-<img src="./assets/additional-assets/footer-banner.svg" width="100%" alt="RAKSHIT.exe — CODE | RESEARCH | INNOVATE | ACHIEVE" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/additional-assets/footer-banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/additional-assets/footer-banner-light.svg" />
+  <img src="./assets/additional-assets/footer-banner.svg" width="100%" alt="RAKSHIT.exe — CODE | RESEARCH | INNOVATE | ACHIEVE" />
+</picture>
 
 </div>
