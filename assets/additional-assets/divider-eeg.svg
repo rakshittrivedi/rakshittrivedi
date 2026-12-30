@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34">
+  <defs>
+    <linearGradient id="eegGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4C0" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#1E6B73" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#52E0D0" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#1E6B73" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#00D4C0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="reveal">
+      <rect x="0" y="0" width="1200" height="34"/>
+    </clipPath>
+  </defs>
+  <line x1="20" y1="17" x2="1180" y2="17" stroke="#13333B" stroke-width="1" stroke-dasharray="4 6"/>
+  <g clip-path="url(#reveal)">
+    <path d="M0,17 L180,17 L195,12 L205,22 L215,5 L226,29 L238,14 L250,19 L265,17 L480,17 L492,13 L502,21 L512,6 L523,28 L534,12 L546,20 L560,17 L780,17 L795,11 L805,23 L816,4 L828,30 L840,13 L852,19 L866,17 L1080,17 L1094,13 L1104,21 L1114,6 L1125,28 L1136,12 L1148,20 L1162,17 L1200,17"
+          fill="none" stroke="url(#eegGrad)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-300" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.2" fill="#52E0D0">
+      <animate attributeName="cx" values="60;1140" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="17" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

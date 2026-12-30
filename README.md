@@ -1,231 +1,239 @@
-
-<!-- =====================================================
-     RAKSHIT TRIVEDI | AI/ML ENGINEER & RESEARCHER
-     Single-file GitHub Profile README
-====================================================== -->
+<!-- =========================================================
+     RAKSHIT.exe // AI/ML Engineer • Research Enthusiast
+     GitHub Profile README — https://github.com/rakshittrivedi
+========================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:063B42,100:00D4C0&height=190&section=header&text=Rakshit%20Trivedi&fontSize=52&fontColor=F0F6FC&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20RESEARCH%20ENTHUSIAST%20%7C%20BUILDER&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=52E0D0&center=true&vCenter=true&width=650&lines=Exploring+intelligence.;Engineering+possibilities.;Building+intelligent+systems.;Researching+what+comes+next." alt="Typing animation"/>
-</a>
+<img src="./assets/banner.png" alt="RAKSHIT.exe — Rakshit Trivedi | AI/ML Engineer, Research Enthusiast & Builder" width="100%" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-102A32?style=flat-square&logo=probot&logoColor=52E0D0"/>
-<img src="https://img.shields.io/badge/INTEREST-Research-102A32?style=flat-square&logo=academia&logoColor=52E0D0"/>
-<img src="https://img.shields.io/badge/MINDSET-Builder-102A32?style=flat-square&logo=rocket&logoColor=52E0D0"/>
+<img src="./assets/additional-assets/hero-typing.svg" alt="Exploring intelligence. Engineering possibilities. Building what comes next." width="760" />
 
 <br/><br/>
 
-*Exploring intelligence. Engineering possibilities.*
-*Building what comes next.*
+<a href="#03--featured-projects"><img src="https://img.shields.io/badge/FOCUS-AI%20%26%20RL%20Research-0C232A?style=flat-square&logo=pytorch&logoColor=52E0D0" alt="Focus: AI & RL Research"/></a>&nbsp;
+<a href="#02--the-research-lab"><img src="https://img.shields.io/badge/DOMAIN-Healthcare%20%26%20Agentic%20AI-0C232A?style=flat-square&logo=readthedocs&logoColor=52E0D0" alt="Domain: Healthcare & Agentic AI"/></a>&nbsp;
+<a href="https://portfolio-taupe-rho-67.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE%20SITE-0C232A?style=flat-square&logo=vercel&logoColor=52E0D0" alt="Portfolio"/></a>
+
+<br/><br/>
+
+<sub><a href="#01--about-me"><code>ABOUT</code></a> &nbsp;·&nbsp; <a href="#02--the-research-lab"><code>RESEARCH LAB</code></a> &nbsp;·&nbsp; <a href="#03--featured-projects"><code>PROJECTS</code></a> &nbsp;·&nbsp; <a href="#04--technical-arsenal"><code>ARSENAL</code></a> &nbsp;·&nbsp; <a href="#05--beyond-engineering--the-pixel-corner"><code>PIXEL CORNER</code></a> &nbsp;·&nbsp; <a href="#06--github-analytics"><code>ANALYTICS</code></a> &nbsp;·&nbsp; <a href="#07--lets-connect"><code>CONNECT</code></a></sub>
+
+<br/>
 
 </div>
 
----
+<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
 
 ## `01` / ABOUT ME
 
 ```python
 class RakshitTrivedi:
-
     def __init__(self):
-        self.role = "AI/ML Engineer & Research Enthusiast"
-        self.education = "B.Tech Computer Science (AI)"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Reinforcement Learning",
-            "Research & Innovation",
-            "Entrepreneurship"
-        ]
-        self.current_focus = [
-            "Advanced Python",
-            "Machine Learning",
-            "Agentic AI",
-            "Research Projects"
+        self.handle    = "RAKSHIT.exe"
+        self.role      = "AI/ML Engineer | Research Enthusiast"
+        self.secondary = "Technology Innovator | Entrepreneur | Builder"
+        self.education = "B.Tech in Computer Science (AI Specialization)"
+        self.focus     = [
+            "Machine Learning & Deep Learning",
+            "Reinforcement Learning Experimentation",
+            "Applied AI Research (Healthcare)",
+            "Agentic AI & Intelligent Systems",
+            "Entrepreneurship & Technology Products",
         ]
 
-    def philosophy(self):
-        return "Learn deeply. Build fearlessly. Research relentlessly."
+    def tagline(self):
+        return "Exploring intelligence. Engineering possibilities. Building what comes next."
 ```
 
-I'm a Computer Science undergraduate specializing in Artificial Intelligence, passionate about building intelligent systems and exploring the science behind them.
+I am a Computer Science undergraduate specializing in **Artificial Intelligence**, focused on understanding the principles behind intelligent systems and turning research ideas into working software.
 
-I enjoy experimenting with machine learning algorithms, investigating research problems and transforming technical ideas into practical applications.
+- **Research-driven engineering:** Designing reproducible ML pipelines, reinforcement learning testbeds, and applied AI experiments grounded in real datasets.
+- **Systems builder:** Translating concepts into end-to-end products — from biosignal frameworks to real-time IoT telemetry dashboards and interactive web experiences.
+- **Currently exploring:** **Agentic AI**, reinforcement learning for complex decision-making, and scalable AI-enabled products.
+- **Mindset:** *"Not gifted, just gritted."* — Learn deeply, test honestly, ship thoughtfully.
 
-- 🧠 Exploring ML, DL and Reinforcement Learning.
-- 🔬 Interested in applied AI research, particularly healthcare.
-- ⚙️ Building and experimenting with intelligent systems.
-- 🚀 Interested in entrepreneurship and scalable technology.
-- 🌱 Constantly learning, experimenting and improving.
-
----
+<img src="./assets/additional-assets/divider-eeg.svg" width="100%" alt="" />
 
 ## `02` / THE RESEARCH LAB
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07111F,100:103D43&height=3&section=header" width="100%"/>
+<img src="./assets/research-visual.png" alt="Research Lab Visualization — Biosignal Stream to Latent Features to Neural & RL Policy Space" width="100%" />
 
 </div>
 
-| Research domain | Areas of exploration |
+<br/>
+
+| Domain | Focus Areas & Exploration |
 |:---|:---|
-| Artificial Intelligence | Intelligent systems, AI applications |
-| Machine Learning | Classification, ensemble learning |
-| Reinforcement Learning | DQN, A3C, policy learning |
-| Healthcare AI | EEG analysis, Parkinson's detection |
-| Emerging Technology | Agentic AI, intelligent automation |
+| **Machine Learning** | Leakage-free pipelines, classification, feature engineering, model evaluation |
+| **Deep Learning** | Spatiotemporal neural architectures (EEGNet, DeepConvNet, ShallowConvNet) |
+| **Reinforcement Learning** | DQN, PPO, A2C, A3C, contextual-bandit formulation, reward shaping |
+| **Ensemble Learning** | Multi-model stacking, boosting, SACK ensemble methodology |
+| **AI in Healthcare** | Resting-state EEG analysis, Parkinson's Disease vs. Healthy Control research |
+| **Intelligent Systems** | End-to-end telemetry pipelines, adaptive software architectures |
+| **NLP** | Language-model-powered assistants and applied natural language workflows |
+| **Agentic AI** | Autonomous reasoning loops, tool-augmented AI systems, intelligent automation |
 
-### Current research interests
+> **Research Ethos:** Prioritize clean validation splits, explainability, and honest reporting over inflated claims.
 
-- Reinforcement Learning for complex decision-making.
-- AI-assisted healthcare applications.
-- Intelligent systems and ensemble architectures.
-- Machine learning for real-world datasets.
-
----
+<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
 
 ## `03` / FEATURED PROJECTS
 
-### 01. EEG × Reinforcement Learning
+### `01` · EEG × Reinforcement Learning
 
-**An experimental exploration of reinforcement learning for EEG signal analysis.**
+> **Modular ML & RL framework for resting-state EEG classification targeting Parkinson's Disease (PD) vs. Healthy Control (HC) research.**
 
-Worked with publicly available datasets and experimented with multiple RL algorithms, including:
+- Compares **three model paradigms** under identical subject-grouped splits (`GroupShuffleSplit`) with zero normalization leakage:
+  - **Classical ML:** `scikit-learn` pipelines (`GradientBoosting`, linear `SVM`, `LogisticRegression`, `RidgeClassifier`) on Welch spectral features and clinical covariates.
+  - **Deep EEG Baselines:** End-to-end PyTorch spatiotemporal models (**EEGNet**, **DeepConvNet**, **ShallowConvNet**).
+  - **Reinforcement Learning:** Gymnasium-compatible agents (**DQN**, **PPO**, **A2C**, **A3C**) featuring contextual-bandit classification (`bandit_mode=True`), episode shuffling, and clinical cost-sensitive reward shaping.
+- Includes MNE-Python preprocessing, YAML-tracked experiment runs, **SHAP / channel saliency** explainability, Docker setup, Ruff linting, and an automated pytest suite.
 
-- Deep Q-Network (DQN)
-- Asynchronous Advantage Actor-Critic (A3C)
-- Other reinforcement learning approaches
+**Stack:** `Python` · `PyTorch` · `MNE-Python` · `Gymnasium` · `Scikit-learn` · `SHAP` · `Docker`
 
-**Tech:** Python · Reinforcement Learning · Datasets · Deep Learning
+<sub>*Disclaimer: Intended strictly for academic research and methodological evaluation — not clinically validated for medical diagnosis.*</sub>
 
-<a href="https://github.com/rakshittrivedi/eeg">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EEG%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-### 02. Parkinson's Disease Detection
-
-**An experimental machine learning project exploring healthcare classification.**
-
-- SACK ensemble methodology.
-- Multiple model experimentation.
-- Classification-oriented healthcare research.
-
-**Tech:** Python · Machine Learning · Ensemble Learning
-
-### 03. More experiments coming soon...
-
-<a href="https://github.com/rakshittrivedi?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-102A32?style=for-the-badge&logo=github&logoColor=52E0D0"/>
-</a>
+<a href="https://github.com/rakshittrivedi/eeg"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-EEG--RL-00BFA6?style=for-the-badge&logo=github&logoColor=07111A" alt="View EEG-RL Repository"/></a>
 
 ---
 
-## `04` / TECH ARSENAL
+### `02` · Parkinson's Disease Detection
+
+> **Healthcare classification research exploring multi-model ensemble strategies.**
+
+- Investigates the **SACK ensemble methodology** alongside systematic machine learning experimentation.
+- Focused on robust classification workflows, comparative evaluation, and applied healthcare AI modeling.
+
+**Stack:** `Python` · `Machine Learning` · `Ensemble Learning` · `Healthcare AI`
+
+---
+
+### `03` · Additional Selected Builds
+
+| Project | Description | Stack |
+|:---|:---|:---|
+| **[AquaSave-Codefiesta](https://github.com/rakshittrivedi/AquaSave-Codefiesta)** | Smart rainwater harvesting SCADA dashboard MVP (Codefiesta 5.0 · Team RudraX) with ESP32 telemetry, rule-based leak detection, predictive depletion & weather forecasting. | `TypeScript` · `React` · `Node.js` · `Socket.IO` · `MongoDB` |
+| **[portfolio](https://github.com/rakshittrivedi/portfolio)** | *Neighbourhood Express* — interactive personal portfolio ([live preview](https://portfolio-taupe-rho-67.vercel.app), target domain `rakshittrivedi.cv`) featuring an edge-deployed AI navigator powered by Cloudflare Workers. | `TypeScript` · `Vite` · `Vercel` · `Cloudflare Workers` |
+| **[smart-manufacturing-ai](https://github.com/rakshittrivedi/smart-manufacturing-ai)** | Applied machine learning notebook workflow covering feature scaling, model training, and serialized inference artifacts on a smart manufacturing dataset. | `Python` · `Jupyter` · `Scikit-learn` |
+| **[manga-portfolio](https://github.com/rakshittrivedi/manga-portfolio)** | Creative manga-inspired interactive web experience with smooth motion design and containerized deployment. | `JavaScript` · `React` · `Framer Motion` · `Docker` |
 
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark"/>
-
-### AI / ML & Data Science
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy&theme=dark"/>
-
-### Development & Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,mysql,flutter&theme=dark"/>
-
-</div>
-
----
-
-## `05` / THE PIXEL CORNER
-
-<div align="center">
-
-### Meanwhile, somewhere in the multiverse...
-
-<!--
-Replace the URL below with the externally hosted URL
-of the original pixel-art animated character GIF.
-The GIF should contain the rooftop -> swing -> landing loop.
-No GIF file needs to be committed to this repository.
--->
-
-<img src="YOUR_EXTERNALLY_HOSTED_PIXEL_CHARACTER_GIF_URL"
-     width="320"
-     alt="Pixel-art developer swinging through a futuristic city and returning to his rooftop"/>
-
-<br/>
-
-`[ ROOFTOP MODE ]` → `[ SWING MODE ]` → `[ BACK TO BUILDING ]`
-
-*Even superheroes need a debugging break.*
-
-</div>
-
----
-
-## `06` / BEYOND THE TERMINAL
-
-Technology is more than writing code. It's about identifying problems, connecting ideas and creating things that matter.
-
-Outside engineering, I enjoy:
-
-- 🚀 Entrepreneurship and product building.
-- 🌐 Technology communities and leadership.
-- 🧩 Hackathons and collaborative problem-solving.
-- ✍️ Writing, creative thinking and communication.
-
-I believe the best innovations happen when technical depth meets ambitious thinking.
-
----
-
-## `07` / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rakshittrivedi&show_icons=true&theme=transparent&hide_border=true&title_color=52E0D0&icon_color=52E0D0&text_color=C9D1D9&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshittrivedi&layout=compact&theme=transparent&hide_border=true&title_color=52E0D0&text_color=C9D1D9"/>
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=rakshittrivedi&theme=transparent&hide_border=true&ring=52E0D0&fire=52E0D0&currStreakLabel=52E0D0&sideLabels=C9D1D9&dates=8B949E"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=rakshittrivedi&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%"/>
-
-</div>
-
----
-
-## `08` / LET'S CONNECT
-
-<div align="center">
-
-Interested in research collaborations, AI/ML opportunities, innovative projects or simply discussing interesting ideas?
-
-<a href="https://github.com/rakshittrivedi">
-<img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<sub>Also exploring fundamentals via <a href="https://github.com/rakshittrivedi/75DaysLeetCodeChallenge"><code>75DaysLeetCodeChallenge</code></a> · <a href="https://github.com/rakshittrivedi/pandas-eda"><code>pandas-eda</code></a> · <a href="https://github.com/rakshittrivedi/sql-foundations"><code>sql-foundations</code></a></sub>
 
 <br/><br/>
 
-### `CODE  |  RESEARCH  |  INNOVATE  |  ACHIEVE`
+<a href="https://github.com/rakshittrivedi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-0C232A?style=for-the-badge&logo=github&logoColor=52E0D0" alt="Explore All Repositories"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4C0,50:063B42,100:07111F&height=110&section=footer&animation=fadeIn" width="100%"/>
+</div>
+
+<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+
+## `04` / TECHNICAL ARSENAL
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,html,css&theme=dark" alt="Languages: Python, C, C++, Java, JavaScript, TypeScript, HTML, CSS" />
+
+<br/><br/>
+
+**AI / ML & Data Science**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="AI/ML: PyTorch, TensorFlow, Scikit-learn" />
+
+<sub><code>NumPy</code> · <code>Pandas</code> · <code>SciPy</code> · <code>MNE-Python</code> · <code>Gymnasium</code> · <code>SHAP</code> · <code>Matplotlib</code> · <code>Seaborn</code> · <code>Jupyter</code></sub>
+
+<br/><br/>
+
+**Engineering, Cloud & Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,mysql,react,nodejs,vite,vercel,cloudflare&theme=dark" alt="Tools: Git, GitHub, Linux, VS Code, Docker, MySQL, React, Node.js, Vite, Vercel, Cloudflare" />
+
+<sub><code>SQL</code> · <code>Socket.IO</code> · <code>MongoDB</code> · <code>Pytest</code> · <code>Ruff</code> · <code>YAML</code></sub>
+
+</div>
+
+<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+
+## `05` / BEYOND ENGINEERING &nbsp;·&nbsp; *THE PIXEL CORNER*
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="36%">
+      <img src="./assets/character.png" width="240" alt="Original pixel-art developer character with red-and-black hoodie, headphones, glasses, laptop, and glowing-eyed black cat" />
+      <br/>
+      <sub><code>MASCOT // ORIGINAL CHARACTER</code></sub>
+    </td>
+    <td align="center" width="64%">
+      <img src="./assets/character.gif" width="460" alt="Seamless pixel-art animation: rooftop coding, launching grappling line, swinging across futuristic skyline, landing, and returning to laptop" />
+      <br/>
+      <sub><code>[ ROOFTOP MODE ]</code> → <code>[ SWING MODE ]</code> → <code>[ BACK TO BUILDING ]</code></sub>
+    </td>
+  </tr>
+</table>
+
+*Even builders need a rooftop debugging break.*
+
+</div>
+
+<br/>
+
+Great technology happens where **technical depth meets ambitious execution**. Outside research papers and terminals, I spend time on:
+
+- **Entrepreneurship & Product Building** — Identifying real-world friction and designing software products worth using.
+- **Hackathons & Rapid Prototyping** — Collaborating under tight deadlines (e.g., Codefiesta 5.0 · Team RudraX).
+- **Technology Communities & Leadership** — Connecting curious builders, sharing ideas, and learning together.
+- **Creative Thinking & Visual Craft** — Blending engineering rigor with memorable storytelling and interface design.
+
+<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+
+## `06` / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rakshittrivedi&show_icons=true&theme=transparent&hide_border=true&title_color=52E0D0&icon_color=52E0D0&text_color=C9D1D9&rank_icon=github" alt="Rakshit Trivedi's GitHub Stats" />
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rakshittrivedi&layout=compact&theme=transparent&hide_border=true&title_color=52E0D0&text_color=C9D1D9" alt="Top Languages" />
+
+<br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=rakshittrivedi&theme=transparent&hide_border=true&ring=52E0D0&fire=52E0D0&currStreakLabel=52E0D0&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak Stats" />
+
+<br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rakshittrivedi&bg_color=070B10&color=8BA9B4&line=00D4C0&point=52E0D0&area=true&area_color=0B343C&hide_border=true&custom_title=Contribution%20Telemetry" alt="GitHub Contribution Graph" />
+
+<br/>
+
+<img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakshittrivedi&theme=transparent" alt="GitHub Profile Summary" />
+
+</div>
+
+<img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
+
+## `07` / LET'S CONNECT
+
+<div align="center">
+
+Open to **AI/ML research collaborations**, **engineering opportunities**, **hackathon teams**, and conversations about intelligent systems or ambitious products.
+
+<br/>
+
+<a href="https://github.com/rakshittrivedi"><img src="https://img.shields.io/badge/GITHUB-0C232A?style=for-the-badge&logo=github&logoColor=52E0D0" alt="GitHub"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/rakshit-trivedi-794b9234b"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+<a href="https://portfolio-taupe-rho-67.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-00BFA6?style=for-the-badge&logo=vercel&logoColor=07111A" alt="Portfolio"/></a>&nbsp;
+<a href="mailto:rakshittrivedi106@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=52E0D0" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="./assets/additional-assets/footer-banner.svg" width="100%" alt="RAKSHIT.exe — CODE | RESEARCH | INNOVATE | ACHIEVE" />
 
 </div>
