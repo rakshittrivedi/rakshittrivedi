@@ -1,27 +1,231 @@
-# 💫 About Me:
-👋 About Me<br><br>- 🔭 Currently working on: Exploring and building projects across web, design, research, and AI domains.  <br>- 🤝 Looking to collaborate on: Creative and technical projects—whether it’s web platforms, design experiments, research papers, or AI-powered ideas.  <br>- 🌱 Currently learning: Machine Learning from scratch, step by step.  <br>- 💡 Looking for help with: Growing deeper into AI and discovering other cool tech stuff.  <br>- ❓ Ask me about: Something I don’t know yet—I love learning new things from fresh perspectives.  <br>- 🎉 Fun fact: I thrive on blending chaos with clarity—whether it’s hackathons, family events, or research projects, I like making things both memorable and impactful.
 
+<!-- =====================================================
+     RAKSHIT TRIVEDI | AI/ML ENGINEER & RESEARCHER
+     Single-file GitHub Profile README
+====================================================== -->
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rakshit_trivedi06) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rakshittrivedi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rakshittrivedi106@gmail.com) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat-square&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat-square&logo=anaconda&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=flat-square&logo=jenkins&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat-square&logo=Adobe%20Lightroom&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat-square&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=flat-square&logo=Adobe%20Fonts&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=flat-square&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=flat-square&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat-square&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=flat-square&logo=Adobe%20XD&logoColor=#FF61F6) ![Framer](https://img.shields.io/badge/Framer-black?style=flat-square&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=flat-square&logo=sketch&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=flat-square&logo=gitpod&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=flat-square&logo=testing-library&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=flat-square&logo=Puppeteer&logoSize=auto&logoColor=black) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat-square&logo=selenium&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=flat-square&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=flat-square&logo=cisco&logoColor=black) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rakshittrivedi&theme=gotham&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rakshittrivedi&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rakshittrivedi&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:063B42,100:00D4C0&height=190&section=header&text=Rakshit%20Trivedi&fontSize=52&fontColor=F0F6FC&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20RESEARCH%20ENTHUSIAST%20%7C%20BUILDER&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rakshittrivedi&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=52E0D0&center=true&vCenter=true&width=650&lines=Exploring+intelligence.;Engineering+possibilities.;Building+intelligent+systems.;Researching+what+comes+next." alt="Typing animation"/>
+</a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rakshittrivedi&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-102A32?style=flat-square&logo=probot&logoColor=52E0D0"/>
+<img src="https://img.shields.io/badge/INTEREST-Research-102A32?style=flat-square&logo=academia&logoColor=52E0D0"/>
+<img src="https://img.shields.io/badge/MINDSET-Builder-102A32?style=flat-square&logo=rocket&logoColor=52E0D0"/>
+
+<br/><br/>
+
+*Exploring intelligence. Engineering possibilities.*
+*Building what comes next.*
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=rakshittrivedi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `01` / ABOUT ME
+
+```python
+class RakshitTrivedi:
+
+    def __init__(self):
+        self.role = "AI/ML Engineer & Research Enthusiast"
+        self.education = "B.Tech Computer Science (AI)"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Reinforcement Learning",
+            "Research & Innovation",
+            "Entrepreneurship"
+        ]
+        self.current_focus = [
+            "Advanced Python",
+            "Machine Learning",
+            "Agentic AI",
+            "Research Projects"
+        ]
+
+    def philosophy(self):
+        return "Learn deeply. Build fearlessly. Research relentlessly."
+```
+
+I'm a Computer Science undergraduate specializing in Artificial Intelligence, passionate about building intelligent systems and exploring the science behind them.
+
+I enjoy experimenting with machine learning algorithms, investigating research problems and transforming technical ideas into practical applications.
+
+- 🧠 Exploring ML, DL and Reinforcement Learning.
+- 🔬 Interested in applied AI research, particularly healthcare.
+- ⚙️ Building and experimenting with intelligent systems.
+- 🚀 Interested in entrepreneurship and scalable technology.
+- 🌱 Constantly learning, experimenting and improving.
+
+---
+
+## `02` / THE RESEARCH LAB
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07111F,100:103D43&height=3&section=header" width="100%"/>
+
+</div>
+
+| Research domain | Areas of exploration |
+|:---|:---|
+| Artificial Intelligence | Intelligent systems, AI applications |
+| Machine Learning | Classification, ensemble learning |
+| Reinforcement Learning | DQN, A3C, policy learning |
+| Healthcare AI | EEG analysis, Parkinson's detection |
+| Emerging Technology | Agentic AI, intelligent automation |
+
+### Current research interests
+
+- Reinforcement Learning for complex decision-making.
+- AI-assisted healthcare applications.
+- Intelligent systems and ensemble architectures.
+- Machine learning for real-world datasets.
+
+---
+
+## `03` / FEATURED PROJECTS
+
+### 01. EEG × Reinforcement Learning
+
+**An experimental exploration of reinforcement learning for EEG signal analysis.**
+
+Worked with publicly available datasets and experimented with multiple RL algorithms, including:
+
+- Deep Q-Network (DQN)
+- Asynchronous Advantage Actor-Critic (A3C)
+- Other reinforcement learning approaches
+
+**Tech:** Python · Reinforcement Learning · Datasets · Deep Learning
+
+<a href="https://github.com/rakshittrivedi/eeg">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EEG%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+### 02. Parkinson's Disease Detection
+
+**An experimental machine learning project exploring healthcare classification.**
+
+- SACK ensemble methodology.
+- Multiple model experimentation.
+- Classification-oriented healthcare research.
+
+**Tech:** Python · Machine Learning · Ensemble Learning
+
+### 03. More experiments coming soon...
+
+<a href="https://github.com/rakshittrivedi?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-102A32?style=for-the-badge&logo=github&logoColor=52E0D0"/>
+</a>
+
+---
+
+## `04` / TECH ARSENAL
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark"/>
+
+### AI / ML & Data Science
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy&theme=dark"/>
+
+### Development & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,mysql,flutter&theme=dark"/>
+
+</div>
+
+---
+
+## `05` / THE PIXEL CORNER
+
+<div align="center">
+
+### Meanwhile, somewhere in the multiverse...
+
+<!--
+Replace the URL below with the externally hosted URL
+of the original pixel-art animated character GIF.
+The GIF should contain the rooftop -> swing -> landing loop.
+No GIF file needs to be committed to this repository.
+-->
+
+<img src="YOUR_EXTERNALLY_HOSTED_PIXEL_CHARACTER_GIF_URL"
+     width="320"
+     alt="Pixel-art developer swinging through a futuristic city and returning to his rooftop"/>
+
+<br/>
+
+`[ ROOFTOP MODE ]` → `[ SWING MODE ]` → `[ BACK TO BUILDING ]`
+
+*Even superheroes need a debugging break.*
+
+</div>
+
+---
+
+## `06` / BEYOND THE TERMINAL
+
+Technology is more than writing code. It's about identifying problems, connecting ideas and creating things that matter.
+
+Outside engineering, I enjoy:
+
+- 🚀 Entrepreneurship and product building.
+- 🌐 Technology communities and leadership.
+- 🧩 Hackathons and collaborative problem-solving.
+- ✍️ Writing, creative thinking and communication.
+
+I believe the best innovations happen when technical depth meets ambitious thinking.
+
+---
+
+## `07` / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rakshittrivedi&show_icons=true&theme=transparent&hide_border=true&title_color=52E0D0&icon_color=52E0D0&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshittrivedi&layout=compact&theme=transparent&hide_border=true&title_color=52E0D0&text_color=C9D1D9"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=rakshittrivedi&theme=transparent&hide_border=true&ring=52E0D0&fire=52E0D0&currStreakLabel=52E0D0&sideLabels=C9D1D9&dates=8B949E"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=rakshittrivedi&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%"/>
+
+</div>
+
+---
+
+## `08` / LET'S CONNECT
+
+<div align="center">
+
+Interested in research collaborations, AI/ML opportunities, innovative projects or simply discussing interesting ideas?
+
+<a href="https://github.com/rakshittrivedi">
+<img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### `CODE  |  RESEARCH  |  INNOVATE  |  ACHIEVE`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4C0,50:063B42,100:07111F&height=110&section=footer&animation=fadeIn" width="100%"/>
+
+</div>
