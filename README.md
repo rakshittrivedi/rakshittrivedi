@@ -78,55 +78,111 @@ I am a Computer Science undergraduate specializing in **Artificial Intelligence*
 | **NLP** | Language-model-powered assistants and applied natural language workflows |
 | **Agentic AI** | Autonomous reasoning loops, tool-augmented AI systems, intelligent automation |
 
+<br/>
+
+<details>
+<summary><strong><code>▸ EXPAND</code> &nbsp; Research Hypothesis &amp; Experimental Design (EEG × RL)</strong></summary>
+
+<br/>
+
+- **Problem Context:** Resting-state EEG in Parkinson's Disease commonly exhibits **spectral slowing** — elevated delta (`1–4 Hz`) and theta (`4–8 Hz`) power alongside attenuated alpha (`8–12 Hz`) and beta (`12–30 Hz`) rhythms.
+- **Core Questions Investigated in [`rakshittrivedi/eeg`](https://github.com/rakshittrivedi/eeg):**
+  1. *Contextual-Bandit vs. Sequential MDP:* Treating independent participant recordings with `shuffle=True` and `bandit_mode=True` (zero cross-subject bootstrapping), while retaining sequential mode for temporally coupled streams.
+  2. *Clinical Cost-Sensitive Reward Shaping:* Comparing symmetric, balanced, and asymmetric false-negative penalty regimes to explore screening sensitivity vs. specificity tradeoffs.
+  3. *Fair Cross-Paradigm Evaluation:* Evaluating classical ML, deep EEG CNNs, and RL policies under identical subject-grouped splits (`GroupShuffleSplit`) with zero normalization leakage.
+- **Clinical Note:** Intended strictly for academic research and methodological evaluation — not clinically validated for medical diagnosis.
+
+</details>
+
+<details>
+<summary><strong><code>▸ EXPAND</code> &nbsp; EEG-RL System Architecture Pipeline</strong></summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    RAW["Raw .bdf + participants.tsv"] --> VAL["validation.py<br/>Signal & Schema Checks"]
+    VAL --> PREP["feature_builder.py<br/>1–40 Hz BP · Notch · Avg Ref"]
+    PREP --> WELCH["Welch PSD Features<br/>(Spectral + Clinical)"]
+    PREP --> EPOCH["Fixed-Length Epochs<br/>(N, C, T)"]
+
+    WELCH --> CLF["Classical ML<br/>GBDT · SVM · LogReg · Ridge"]
+    EPOCH --> DEEP["Deep EEG CNNs<br/>EEGNet · DeepConvNet · ShallowConvNet"]
+    WELCH --> RL["RL Agents (EEGEnvironment)<br/>DQN · PPO · A2C · A3C"]
+
+    CLF & DEEP & RL --> EXP["YAML Experiment Runner<br/>CSV · TensorBoard · Checkpoints"]
+    EXP --> XAI["Evaluation & Explainability<br/>Metrics · ROC · SHAP · Saliency"]
+```
+
+</details>
+
+<details>
+<summary><strong><code>▸ EXPAND</code> &nbsp; Core Reading Tracks &amp; Reference Focus</strong></summary>
+
+<br/>
+
+| Track | Key Topics & Architectures |
+|:---|:---|
+| **Deep EEG Modeling** | Compact spatiotemporal CNNs (`EEGNet`, `DeepConvNet`, `ShallowConvNet`) and spectral biomarkers |
+| **Reinforcement Learning** | Value-based (`DQN`), policy-gradient & actor-critic (`PPO`, `A2C`, `A3C`), contextual bandits, reward shaping |
+| **Explainable Healthcare AI** | `KernelSHAP`, permutation importance, EEG channel saliency, leakage-free clinical validation |
+| **Ensemble Learning** | Multi-model stacking, boosting, and SACK ensemble classification workflows |
+| **Agentic AI Systems** | Tool-use loops, edge-hosted LLM navigators, autonomous multi-step developer workflows |
+
+</details>
+
+<br/>
+
 > **Research Ethos:** Prioritize clean validation splits, explainability, and honest reporting over inflated claims.
 
 <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
 
 ## `03` / FEATURED PROJECTS
 
-### `01` · EEG × Reinforcement Learning
+<div align="center">
 
-> **Modular ML & RL framework for resting-state EEG classification targeting Parkinson's Disease (PD) vs. Healthy Control (HC) research.**
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/rakshittrivedi/eeg">
+        <img src="./assets/cards/card-eeg.svg" width="100%" alt="EEG x Reinforcement Learning — Modular ML, CNN & RL Framework" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/cards/card-parkinsons.svg" width="100%" alt="Parkinson's Disease Detection — SACK Ensemble Research" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/rakshittrivedi/AquaSave-Codefiesta">
+        <img src="./assets/cards/card-aquasave.svg" width="100%" alt="AquaSave — Smart Rainwater Harvesting SCADA Platform" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/rakshittrivedi/portfolio">
+        <img src="./assets/cards/card-portfolio.svg" width="100%" alt="Neighbourhood Express Portfolio — TypeScript, Vite & Cloudflare Workers AI" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-- Compares **three model paradigms** under identical subject-grouped splits (`GroupShuffleSplit`) with zero normalization leakage:
-  - **Classical ML:** `scikit-learn` pipelines (`GradientBoosting`, linear `SVM`, `LogisticRegression`, `RidgeClassifier`) on Welch spectral features and clinical covariates.
-  - **Deep EEG Baselines:** End-to-end PyTorch spatiotemporal models (**EEGNet**, **DeepConvNet**, **ShallowConvNet**).
-  - **Reinforcement Learning:** Gymnasium-compatible agents (**DQN**, **PPO**, **A2C**, **A3C**) featuring contextual-bandit classification (`bandit_mode=True`), episode shuffling, and clinical cost-sensitive reward shaping.
-- Includes MNE-Python preprocessing, YAML-tracked experiment runs, **SHAP / channel saliency** explainability, Docker setup, Ruff linting, and an automated pytest suite.
+</div>
 
-**Stack:** `Python` · `PyTorch` · `MNE-Python` · `Gymnasium` · `Scikit-learn` · `SHAP` · `Docker`
+<br/>
 
-<sub>*Disclaimer: Intended strictly for academic research and methodological evaluation — not clinically validated for medical diagnosis.*</sub>
-
-<a href="https://github.com/rakshittrivedi/eeg"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-EEG--RL-00BFA6?style=for-the-badge&logo=github&logoColor=07111A" alt="View EEG-RL Repository"/></a>
-
----
-
-### `02` · Parkinson's Disease Detection
-
-> **Healthcare classification research exploring multi-model ensemble strategies.**
-
-- Investigates the **SACK ensemble methodology** alongside systematic machine learning experimentation.
-- Focused on robust classification workflows, comparative evaluation, and applied healthcare AI modeling.
-
-**Stack:** `Python` · `Machine Learning` · `Ensemble Learning` · `Healthcare AI`
-
----
-
-### `03` · Additional Selected Builds
+### Additional Selected Builds
 
 | Project | Description | Stack |
 |:---|:---|:---|
-| **[AquaSave-Codefiesta](https://github.com/rakshittrivedi/AquaSave-Codefiesta)** | Smart rainwater harvesting SCADA dashboard MVP (Codefiesta 5.0 · Team RudraX) with ESP32 telemetry, rule-based leak detection, predictive depletion & weather forecasting. | `TypeScript` · `React` · `Node.js` · `Socket.IO` · `MongoDB` |
-| **[portfolio](https://github.com/rakshittrivedi/portfolio)** | *Neighbourhood Express* — interactive personal portfolio ([live preview](https://portfolio-taupe-rho-67.vercel.app), target domain `rakshittrivedi.cv`) featuring an edge-deployed AI navigator powered by Cloudflare Workers. | `TypeScript` · `Vite` · `Vercel` · `Cloudflare Workers` |
 | **[smart-manufacturing-ai](https://github.com/rakshittrivedi/smart-manufacturing-ai)** | Applied machine learning notebook workflow covering feature scaling, model training, and serialized inference artifacts on a smart manufacturing dataset. | `Python` · `Jupyter` · `Scikit-learn` |
 | **[manga-portfolio](https://github.com/rakshittrivedi/manga-portfolio)** | Creative manga-inspired interactive web experience with smooth motion design and containerized deployment. | `JavaScript` · `React` · `Framer Motion` · `Docker` |
+| **[75DaysLeetCodeChallenge](https://github.com/rakshittrivedi/75DaysLeetCodeChallenge)** | Structured problem-solving and data structures practice in Python. | `Python` · `DSA` |
+| **[pandas-eda](https://github.com/rakshittrivedi/pandas-eda)** | Exploratory data analysis sprint notebooks covering cleaning, aggregation, and insight extraction. | `Python` · `Pandas` · `Jupyter` |
+| **[sql-foundations](https://github.com/rakshittrivedi/sql-foundations)** | Applied SQL analytics covering joins, CTEs, subqueries, and window functions. | `SQL` · `Analytics` |
 
 <div align="center">
 
-<sub>Also exploring fundamentals via <a href="https://github.com/rakshittrivedi/75DaysLeetCodeChallenge"><code>75DaysLeetCodeChallenge</code></a> · <a href="https://github.com/rakshittrivedi/pandas-eda"><code>pandas-eda</code></a> · <a href="https://github.com/rakshittrivedi/sql-foundations"><code>sql-foundations</code></a></sub>
-
-<br/><br/>
+<br/>
 
 <a href="https://github.com/rakshittrivedi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-0C232A?style=for-the-badge&logo=github&logoColor=52E0D0" alt="Explore All Repositories"/></a>
 
@@ -190,9 +246,17 @@ I am a Computer Science undergraduate specializing in **Artificial Intelligence*
 Great technology happens where **technical depth meets ambitious execution**. Outside research papers and terminals, I spend time on:
 
 - **Entrepreneurship & Product Building** — Identifying real-world friction and designing software products worth using.
-- **Hackathons & Rapid Prototyping** — Collaborating under tight deadlines (e.g., Codefiesta 5.0 · Team RudraX).
+- **Hackathons & Rapid Prototyping** — Collaborating under tight deadlines (e.g., Codefiesta 5.0 · Team RudraX, SIH26012).
 - **Technology Communities & Leadership** — Connecting curious builders, sharing ideas, and learning together.
 - **Creative Thinking & Visual Craft** — Blending engineering rigor with memorable storytelling and interface design.
+
+<br/>
+
+<div align="center">
+
+<img src="./assets/additional-assets/timeline.svg" width="100%" alt="Verified GitHub Build Milestone Timeline (2025.02 to NEXT)" />
+
+</div>
 
 <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
 
@@ -200,10 +264,27 @@ Great technology happens where **technical depth meets ambitious execution**. Ou
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rakshittrivedi&show_icons=true&theme=transparent&hide_border=true&title_color=52E0D0&icon_color=52E0D0&text_color=C9D1D9&rank_icon=github" alt="Rakshit Trivedi's GitHub Stats" />
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rakshittrivedi&layout=compact&theme=transparent&hide_border=true&title_color=52E0D0&text_color=C9D1D9" alt="Top Languages" />
+<img width="49%" src="./assets/stats-card.svg" alt="Self-hosted GitHub Telemetry Card for rakshittrivedi" />
+<img width="49%" src="./assets/langs-card.svg" alt="Self-hosted Language Distribution Card for rakshittrivedi" />
 
 <br/>
+
+<img width="100%" src="./assets/github-snake-dark.svg" alt="Animated Contribution Snake over rakshittrivedi's live 12-month GitHub contribution grid" />
+
+<br/>
+
+<sub>Auto-updated every 12 hours via <code>.github/workflows/update-stats.yml</code> &nbsp;·&nbsp; <!-- LAST_SYNC:START -->`LAST_SYNC: 2026-12-30 07:00 UTC`<!-- LAST_SYNC:END --></sub>
+
+</div>
+
+<br/>
+
+<details>
+<summary><strong><code>▸ EXPAND</code> &nbsp; Additional Live External Telemetry (Streak &amp; Activity Graph)</strong></summary>
+
+<br/>
+
+<div align="center">
 
 <img width="72%" src="https://streak-stats.demolab.com?user=rakshittrivedi&theme=transparent&hide_border=true&ring=52E0D0&fire=52E0D0&currStreakLabel=52E0D0&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak Stats" />
 
@@ -211,11 +292,9 @@ Great technology happens where **technical depth meets ambitious execution**. Ou
 
 <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rakshittrivedi&bg_color=070B10&color=8BA9B4&line=00D4C0&point=52E0D0&area=true&area_color=0B343C&hide_border=true&custom_title=Contribution%20Telemetry" alt="GitHub Contribution Graph" />
 
-<br/>
-
-<img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakshittrivedi&theme=transparent" alt="GitHub Profile Summary" />
-
 </div>
+
+</details>
 
 <img src="./assets/additional-assets/divider-pulse.svg" width="100%" alt="" />
 

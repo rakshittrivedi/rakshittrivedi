@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="202" viewBox="0 0 568 202">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091017"/>
+      <stop offset="100%" stop-color="#0B1922"/>
+    </linearGradient>
+    <linearGradient id="stop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52E0D0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00BFA6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="566" height="200" rx="10" fill="url(#sbg)" stroke="#1B4650" stroke-width="1.4"/>
+  <line x1="20" y1="2" x2="520" y2="2" stroke="url(#stop)" stroke-width="2"/>
+  <circle cx="30" cy="30" r="3.5" fill="#52E0D0">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="34" font-family="'Consolas','Courier New',monospace" font-size="12" font-weight="700" fill="#52E0D0" letter-spacing="1.4">GITHUB TELEMETRY // @rakshittrivedi</text>
+  <text x="542" y="34" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#6F909E">SINCE 2025 · 8 FOLLOWERS</text>
+  <rect x="26" y="58" width="164" height="52" rx="6" fill="#0B1922" stroke="#18424B" stroke-width="1"/><text x="38" y="78" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#7DA0AE" letter-spacing="0.8">CONTRIBUTIONS (1Y)</text><text x="38" y="98" font-family="'Segoe UI','Arial',sans-serif" font-size="16" font-weight="700" fill="#52E0D0">224</text><rect x="202" y="58" width="164" height="52" rx="6" fill="#0B1922" stroke="#18424B" stroke-width="1"/><text x="214" y="78" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#7DA0AE" letter-spacing="0.8">PUBLIC REPOS</text><text x="214" y="98" font-family="'Segoe UI','Arial',sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">19 (15 own)</text><rect x="378" y="58" width="164" height="52" rx="6" fill="#0B1922" stroke="#18424B" stroke-width="1"/><text x="390" y="78" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#7DA0AE" letter-spacing="0.8">STARS EARNED</text><text x="390" y="98" font-family="'Segoe UI','Arial',sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">4</text><rect x="26" y="122" width="164" height="52" rx="6" fill="#0B1922" stroke="#18424B" stroke-width="1"/><text x="38" y="142" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#7DA0AE" letter-spacing="0.8">ACTIVE DAYS (1Y)</text><text x="38" y="162" font-family="'Segoe UI','Arial',sans-serif" font-size="16" font-weight="700" fill="#52E0D0">31</text><rect x="202" y="122" width="164" height="52" rx="6" fill="#0B1922" stroke="#18424B" stroke-width="1"/><text x="214" y="142" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#7DA0AE" letter-spacing="0.8">LONGEST STREAK</text><text x="214" y="162" font-family="'Segoe UI','Arial',sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">8 days</text><rect x="378" y="122" width="164" height="52" rx="6" fill="#0B1922" stroke="#18424B" stroke-width="1"/><text x="390" y="142" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#7DA0AE" letter-spacing="0.8">CURRENT STREAK</text><text x="390" y="162" font-family="'Segoe UI','Arial',sans-serif" font-size="16" font-weight="700" fill="#52E0D0">1 days</text>
+  <text x="26" y="188" font-family="'Consolas','Courier New',monospace" font-size="9.5" fill="#5C7F8A">SELF-HOSTED · ZERO THIRD-PARTY UPTIME DEPENDENCY</text>
+</svg>

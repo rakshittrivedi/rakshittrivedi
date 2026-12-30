@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="214" viewBox="0 0 580 214">
+  <defs>
+    <linearGradient id="cbg_04" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091017"/>
+      <stop offset="60%" stop-color="#0B1620"/>
+      <stop offset="100%" stop-color="#091A22"/>
+    </linearGradient>
+    <linearGradient id="ctop_04" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52E0D0" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#00BFA6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00BFA6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cglow_04" cx="92%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#00BFA6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00BFA6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="1" y="1" width="578" height="212" rx="10" fill="url(#cbg_04)" stroke="#1B4650" stroke-width="1.4"/>
+  <rect x="1" y="1" width="578" height="212" rx="10" fill="url(#cglow_04)"/>
+  <line x1="20" y1="2" x2="540" y2="2" stroke="url(#ctop_04)" stroke-width="2"/>
+
+  <!-- Subtle corner brackets -->
+  <path d="M10,24 L10,10 L24,10" fill="none" stroke="#52E0D0" stroke-width="1.3" opacity="0.55"/>
+  <path d="M556,204 L570,204 L570,190" fill="none" stroke="#52E0D0" stroke-width="1.3" opacity="0.45"/>
+
+  <!-- Header Row -->
+  <text x="26" y="34" font-family="'Consolas','Courier New',monospace" font-size="11.5" font-weight="700" fill="#52E0D0" letter-spacing="1.6">PROJECT // 04</text>
+
+  <rect x="439.6" y="18" width="114.4" height="22" rx="4" fill="#0B222A" stroke="#1E5863" stroke-width="1"/>
+  <circle cx="450.6" cy="29" r="3" fill="#52E0D0">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="459.6" y="33" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#B6EDE6" letter-spacing="0.6">LIVE WEB APP</text>
+
+  <!-- Title & Subtitle -->
+  <text x="26" y="66" font-family="'Segoe UI','Arial',sans-serif" font-size="22" font-weight="700" fill="#F0F6FC" letter-spacing="0.3">Neighbourhood Express Portfolio</text>
+  <text x="26" y="84" font-family="'Consolas','Courier New',monospace" font-size="11" fill="#52E0D0" opacity="0.88">Interactive Site + Edge AI Navigator  ·  rakshittrivedi.cv</text>
+
+  <!-- Concise Description -->
+  <text x="26" y="103" font-family="'Segoe UI','Arial',sans-serif" font-size="12.2" fill="#B0C4CE">Custom TypeScript &amp; Vite personal site featuring a Cloudflare</text>
+  <text x="26" y="119" font-family="'Segoe UI','Arial',sans-serif" font-size="12.2" fill="#8FA8B5">Workers AI navigator deployed on Vercel Edge.</text>
+
+  <!-- Mini Pipeline -->
+  <rect x="26" y="128" width="83" height="24" rx="4" fill="#0B1E26" stroke="#1E525C" stroke-width="1"/><text x="67.5" y="144" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10.5" fill="#9EE9E0">Vite + TS</text><line x1="112" y1="140" x2="126" y2="140" stroke="#00BFA6" stroke-width="1.2" opacity="0.75"/><polygon points="126,137 131,140 126,143" fill="#52E0D0" opacity="0.8"/><rect x="131" y="128" width="97" height="24" rx="4" fill="#0B1E26" stroke="#1E525C" stroke-width="1"/><text x="179.5" y="144" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10.5" fill="#9EE9E0">Vercel Edge</text><line x1="231" y1="140" x2="245" y2="140" stroke="#00BFA6" stroke-width="1.2" opacity="0.75"/><polygon points="245,137 250,140 245,143" fill="#52E0D0" opacity="0.8"/><rect x="250" y="128" width="90" height="24" rx="4" fill="#0B1E26" stroke="#1E525C" stroke-width="1"/><text x="295.0" y="144" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10.5" fill="#9EE9E0">CF Workers</text><line x1="343" y1="140" x2="357" y2="140" stroke="#00BFA6" stroke-width="1.2" opacity="0.75"/><polygon points="357,137 362,140 357,143" fill="#52E0D0" opacity="0.8"/><rect x="362" y="128" width="76" height="24" rx="4" fill="#0B1E26" stroke="#1E525C" stroke-width="1"/><text x="400.0" y="144" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10.5" fill="#9EE9E0">Llama AI</text>
+
+  <!-- Subtle separator -->
+  <line x1="26" y1="163" x2="554" y2="163" stroke="#16353D" stroke-width="1"/>
+
+  <!-- Tech Stack Tags -->
+  <rect x="26" y="172" width="84.0" height="22" rx="4" fill="#0D222B" stroke="#19424B" stroke-width="1"/><text x="68.0" y="186.5" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#B8D4DC">TypeScript</text><rect x="118.0" y="172" width="48" height="22" rx="4" fill="#0D222B" stroke="#19424B" stroke-width="1"/><text x="142.0" y="186.5" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#B8D4DC">Vite</text><rect x="174.0" y="172" width="84.0" height="22" rx="4" fill="#0D222B" stroke="#19424B" stroke-width="1"/><text x="216.0" y="186.5" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#B8D4DC">Cloudflare</text><rect x="266.0" y="172" width="56.8" height="22" rx="4" fill="#0D222B" stroke="#19424B" stroke-width="1"/><text x="294.4" y="186.5" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#B8D4DC">Vercel</text>
+
+  <!-- Action Link Hint -->
+  <text x="554" y="187" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="10.5" font-weight="700" fill="#52E0D0" letter-spacing="0.8">VIEW REPO →</text>
+</svg>
